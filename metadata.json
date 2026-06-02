@@ -1,0 +1,6 @@
+{
+  "name": "AML Compliance Investigation Simulator",
+  "description": "A gamified simulator for bank employees to master AML, Risk Identification, Compliance, Ethics, and Decision Making through interactive client and investigation scenarios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
